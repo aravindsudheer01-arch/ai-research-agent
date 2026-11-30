@@ -17,3 +17,19 @@ outputs/
 
 # Mac files
 .DS_Store
+
+# Server-only demo credentials
+.streamlit/secrets.toml
+.pytest_cache/
+
+.venv312/
+
+# Additional local credentials and runtime data
+credentials*.json
+token*.json
+client_secret*.json
+*.pem
+*.key
+*.sqlite*
+*.db
+*.log
